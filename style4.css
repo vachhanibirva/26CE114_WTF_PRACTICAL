@@ -1,0 +1,39 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+    background: #fff4e6;
+    color: #4e342e;
+    transition: 0.5s;
+}
+.dark{
+    background: #222;
+    color: white;
+}
+h1{
+    color: #e65100;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    background: #e65100;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background: #bf360c;
+}
+input[type="text"]{
+    padding: 8px;
+    width: 250px;
+    border: 1px solid #e65100;
+    border-radius: 5px;
+}
+img{
+    border-radius: 10px;
+    transition: 0.3s;
+}
+li{
+    padding: 8px;
+}
